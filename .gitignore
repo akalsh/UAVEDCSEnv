@@ -1,0 +1,30 @@
+# Local environments, upstream sources, credentials and build products
+.env
+.env.*
+.venv/
+.deps/
+__pycache__/
+*.py[cod]
+*.so
+*.o
+.ruff_cache/
+.pytest_cache/
+
+# Model weights, optimizer states and console output
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.tmp
+*.log
+
+# Live runs are separate from the versioned results/ snapshot.
+/run*/
+/v100_*/
+/territory_*/
+/paired*.csv
+/diag_v100/spatial[0-9]*/
+/diag_v100/*.jsonl
+/diag_v100/*.csv
+*.npz
+!results/**/*.npz

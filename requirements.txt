@@ -1,0 +1,13 @@
+# Direct dependencies of the frozen experiments (Python 3.12, V100 / CUDA 12.4).
+# Install a CUDA-enabled PyTorch wheel first. PARCO is loaded from ROOT/src.
+torch==2.5.1
+torchrl==0.6.0
+tensordict==0.6.2
+rl4co==0.5.2
+lightning==2.5.1.post0
+numpy==2.2.6
+scipy==1.18.1
+pandas==2.3.3
+numba==0.61.2
+PyYAML==6.0.3
+robust-downloader==0.0.2

@@ -1,0 +1,5 @@
+*.py text eol=lf
+*.cpp text eol=lf
+*.md text eol=lf
+*.npz binary
+results/** -text linguist-generated=true whitespace=cr-at-eol
