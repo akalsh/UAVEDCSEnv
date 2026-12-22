@@ -20,6 +20,7 @@ __pycache__/
 
 # Live runs are separate from the versioned results/ snapshot.
 /run*/
+/run*.exit
 /v100_*/
 /territory_*/
 /paired*.csv
