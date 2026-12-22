@@ -1,0 +1,11 @@
+{
+  "device": "cuda",
+  "seed": 101,
+  "test_seed": 2026,
+  "steps": 100,
+  "batch": 16,
+  "test_size": 100,
+  "n": 12,
+  "m": 3,
+  "hardware": "Tesla V100-SXM2-16GB"
+}

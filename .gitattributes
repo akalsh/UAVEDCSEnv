@@ -2,4 +2,5 @@
 *.cpp text eol=lf
 *.md text eol=lf
 *.npz binary
+*.pt binary
 results/** -text linguist-generated=true whitespace=cr-at-eol

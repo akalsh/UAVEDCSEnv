@@ -1,0 +1,12 @@
+{
+  "n": 100,
+  "starts": 9,
+  "steps": 120000,
+  "threads": 8,
+  "preflight": false,
+  "sources": {
+    "uav_plane_repair.py": "2f0408cc1b79f4c5cdb04e34e0e1cc9d4ac37897f8805c1c26210d6b01335d64",
+    "uav_stations.cpp": "bce449a3c7c92fa850381223fc17bb78e9698a38c50f349c54d7ea7552f4f707",
+    "uav_stations.py": "a70809343e88d0e3a439b9153624c745e055a592d9f6a20aa19ed518be345a2b"
+  }
+}

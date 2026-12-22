@@ -1,0 +1,170 @@
+{
+  "data_sha256": "81f8a09efb4c8fe3dda9b6e9c53d79726aa71a44b9eafac0391f134c45be6aef",
+  "test_seed": 2026,
+  "model_seeds": [
+    101,
+    202,
+    303
+  ],
+  "instances": 100,
+  "bootstrap": "10000 paired case resamples after seed averaging, percentile 95%, RNG 42",
+  "definitions": {
+    "legs": "H home, T task, P public; public_legs sums HP,TP,PP,PT,PH",
+    "km": "HT + TT + TH + public_legs; or paired sortie_count + length + public_detour",
+    "direct": "shortcut P geometrically, not necessarily feasible; length effects at midpoint counts",
+    "wh": "flight + service; paired distance + intensity + service; excludes grid losses",
+    "time": "unprefixed fleet sums; mean_ per UAV; critical_ last finisher (min ID tie)",
+    "active_wait_s": "READY WAIT with later dispatch; post_finish excluded from finish",
+    "terminal": "subset of home_charge after last unload; extension = max finish - max unload",
+    "nn": "directed task neighbours; excess pp above random assignment at fixed group sizes",
+    "intervals": "delta = left minus right; descriptive, conditional on saved seeds"
+  },
+  "runs": {
+    "ME_101": {
+      "files": {
+        "run_objectives_01/ME_101.npz": "324d846a2f05beb4f427d0aa8f710dc688b7e4997f8d14d51bf821c4299490ae"
+      },
+      "verified_cases": 100,
+      "verified_planes": 1000,
+      "max_abs": {
+        "seconds": 5.340576171875e-05,
+        "metres": 0.008385403678403236,
+        "charge_s": 9.1552734375e-05,
+        "idle_s": 0.000476837158203125,
+        "flight_wh": 8.486836134125042e-05,
+        "service_wh": 1.1037636937771822e-05,
+        "queue_s": 9.632110595703125e-05
+      }
+    },
+    "ME_202": {
+      "files": {
+        "run_objectives_01/ME_202.npz": "fcb2df68398f311f2a2a362487cc58b044d6dd5cde9e7cb1599c60a80729deef"
+      },
+      "verified_cases": 100,
+      "verified_planes": 1000,
+      "max_abs": {
+        "seconds": 5.340576171875e-05,
+        "metres": 0.008145307307131588,
+        "charge_s": 6.4849853515625e-05,
+        "idle_s": 0.00048065185546875,
+        "flight_wh": 8.774409059242316e-05,
+        "service_wh": 1.166982620759427e-05,
+        "queue_s": 4.9591064453125e-05
+      }
+    },
+    "ME_303": {
+      "files": {
+        "run_objectives_01/ME_303.npz": "f5dd5c1618bd763daac68db61e71ae30d405961252447e0b55bae50eb3ec19a8"
+      },
+      "verified_cases": 100,
+      "verified_planes": 1000,
+      "max_abs": {
+        "seconds": 4.76837158203125e-05,
+        "metres": 0.007979945163242519,
+        "charge_s": 7.62939453125e-05,
+        "idle_s": 0.000415802001953125,
+        "flight_wh": 7.585366927287396e-05,
+        "service_wh": 1.0248704086279758e-05,
+        "queue_s": 5.7220458984375e-05
+      }
+    },
+    "M_101": {
+      "files": {
+        "run_objectives_01/M_101.npz": "de85b7db8a81b577a36f606e6b089ec1bdc1447c160badfa465ca07407ef8e84"
+      },
+      "verified_cases": 100,
+      "verified_planes": 1000,
+      "max_abs": {
+        "seconds": 4.1961669921875e-05,
+        "metres": 0.009530195704428479,
+        "charge_s": 0.0001239776611328125,
+        "idle_s": 0.0003757476806640625,
+        "flight_wh": 8.810920996893401e-05,
+        "service_wh": 9.154777799835756e-06,
+        "queue_s": 7.62939453125e-06
+      }
+    },
+    "M_202": {
+      "files": {
+        "run_objectives_01/M_202.npz": "10d872839da4464dc60c7409649e3a75581719ab44cce7e5d0a10eb9271fc4bb"
+      },
+      "verified_cases": 100,
+      "verified_planes": 1000,
+      "max_abs": {
+        "seconds": 4.57763671875e-05,
+        "metres": 0.008092851305264048,
+        "charge_s": 0.0001087188720703125,
+        "idle_s": 0.000446319580078125,
+        "flight_wh": 8.08378229066875e-05,
+        "service_wh": 1.0737879875932776e-05,
+        "queue_s": 1.9073486328125e-06
+      }
+    },
+    "M_303": {
+      "files": {
+        "run_objectives_01/M_303.npz": "f76c426ef11ba3067d0a7029c915ad7cc3d9fd1f722abebd23486c72df371988"
+      },
+      "verified_cases": 100,
+      "verified_planes": 1000,
+      "max_abs": {
+        "seconds": 3.0517578125e-05,
+        "metres": 0.013079497730359435,
+        "charge_s": 9.298324584960938e-05,
+        "idle_s": 0.0003070831298828125,
+        "flight_wh": 0.00010156727728372061,
+        "service_wh": 1.0790109826075422e-05,
+        "queue_s": 2.288818359375e-05
+      }
+    },
+    "U4": {
+      "files": {
+        "run_scale_01/U4_60_10_b1_p1.npz": "d7aca1e26557fd9d7f413fcde2aff11d99fddd07c70a762ba8046f441c99a59a"
+      },
+      "verified_cases": 100,
+      "verified_planes": 1000,
+      "max_abs": {
+        "seconds": 4.57763671875e-05,
+        "metres": 0.006043546600267291,
+        "charge_s": 8.392333984375e-05,
+        "idle_s": 0.0003814697265625,
+        "flight_wh": 9.02608250044068e-05,
+        "service_wh": 9.583053909523187e-06,
+        "queue_s": 0.00014531612396240234
+      }
+    },
+    "U5": {
+      "files": {
+        "run_uav_search_01/U5_0_p1.pt": "c759e5f7c549fe38e6252b757a4f614f1f61455350e798d7c4eead4d9036946e",
+        "run_uav_search_01/U5_0_p1.json": "5d261ba24078d6f0341d77d72961f1037abc0f8a7f4b7ff4ecf81d508ac0e668"
+      },
+      "verified_cases": 100,
+      "verified_planes": 1000,
+      "max_abs": {
+        "seconds": 0.0,
+        "metres": 0.006468315004894976,
+        "charge_s": 0.0,
+        "idle_s": 0.0,
+        "flight_wh": 5.951125922365463e-05,
+        "service_wh": 1.7735266169438546e-05,
+        "queue_s": 0.0
+      }
+    },
+    "U5_equal": {
+      "files": {
+        "run_uav_search_01/U5_equal_0_p1.pt": "a60b1c810ea45138a729821281ca0dd1ee4aeb36c74832dbdece7388cee16bef",
+        "run_uav_search_01/U5_equal_0_p1.json": "b9a224e2664147ded33eb6dca8b90baa94ba009b5fd964b42c5160595ee6a338"
+      },
+      "verified_cases": 100,
+      "verified_planes": 1000,
+      "max_abs": {
+        "seconds": 0.0,
+        "metres": 0.005739013729908038,
+        "charge_s": 0.0,
+        "idle_s": 0.0,
+        "flight_wh": 5.972965635692162e-05,
+        "service_wh": 1.3987806624982113e-05,
+        "queue_s": 0.0
+      }
+    }
+  }
+}

@@ -29,3 +29,8 @@ __pycache__/
 /diag_v100/*.csv
 *.npz
 !results/**/*.npz
+
+# Frozen UAV policies and action tensors, never live optimizer states.
+!results/uav/run_*/*.pt
+!results/uav/run_*/main/*.pt
+!results/uav/run_*/low/*.pt

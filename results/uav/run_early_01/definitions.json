@@ -1,0 +1,13 @@
+{
+  "summary_wall_s": 30.654918413958512,
+  "modes": "GF/GP/SF/SP: greedy/sample, fixed/permuted",
+  "common": "U4 greedy fixed states and proposal prefixes. Proposed/action are U4, not the scored model.",
+  "reference": "Replayed original saved greedy routes. trajectory.csv uses CPU reruns instead.",
+  "choices": "READY with >=2 conditional proposals; entropy nats, gap top minus second probability",
+  "returnable": "At task with HOME and at least one task in conditional mask; split by # picked since HOME.",
+  "estimator": "Mean within case, then all draws, then seeds. No selection. _n is mean count per case.",
+  "pairing": "Left-right per case/draw/seed, deterministic GF/U4 reused. 95% percentile bootstrap, 10000 case resamples RNG 42 conditional on fixed model and rollout seeds.",
+  "breakdown": "uav_breakdown.account and difference; H home, T task, P station. critical_=last finisher.",
+  "all_singleton": "Pure H-T-H: breakdown.replay plus radial geometry. Pool TT_km/TT_count for means. When TT disappears, hold its paired leg length fixed (all effect in count, none in length).",
+  "seeds": "Action Gumbels by event/rank/case/node; separate permutation generator, shared order per event."
+}
