@@ -61,9 +61,10 @@ def audit(folder):
         np.testing.assert_allclose(sum(list(effects.values())[1:]), effects['gap'], atol=1e-8, rtol=0)
         print(y, {k: float(v.mean()) for k,v in effects.items()})
         table.extend(dict(year=y, case=i, **{k:v[i] for k,v in effects.items()}) for i in range(100))
-    write(folder / 'paired_cases.csv', table)
     print('REPAIR_AUDIT_COMPLETE', len(jobs) * 100 * (1 + len(STAGES)) * 2)
+    return table
 
 
 if __name__ == '__main__':
-    audit(Path(sys.argv[1]))
+    folder = Path(sys.argv[1])
+    write(folder / 'paired_cases.csv', audit(folder))
